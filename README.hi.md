@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर परियोजना की संपूर्ण प्रक्रिया की दस्तावेज़-शृंखला का रजिस्टर, जिसमें निविदा की कड़ी आरंभ दस्तावेज़ का क्रमांक दोहराती है, अनुबंध पर अनुमोदन से पहले हस्ताक्षर हैं, और परिवर्तन में अपठनीय राशि तथा टेम्पलेट प्लेसहोल्डर है; नीचे PC-004 और PC-005 कार्ड तथा रिपोर्ट पंक्ति — अंतर और न-चली जाँचें अलग, निर्णय समीक्षक के पास">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर परियोजना की संपूर्ण प्रक्रिया की दस्तावेज़-शृंखला का रजिस्टर, जिसमें निविदा की कड़ी आरंभ दस्तावेज़ का क्रमांक दोहराती है, अनुबंध पर अनुमोदन से पहले हस्ताक्षर हैं, और परिवर्तन में अपठनीय राशि तथा टेम्पलेट प्लेसहोल्डर है; नीचे PC-004 और PC-005 कार्ड तथा रिपोर्ट पंक्ति — अंतर और न-चली जाँचें अलग, निर्णय समीक्षक के पास">
 </picture>
 
 # dsh-pipeline-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-pipeline-check
 सामग्री JSON या YAML है। उपकरण आपके द्वारा दिए गए `file` या `material` को पढ़ता है और मूल को कभी नहीं बदलता; Excel को पहले JSON/YAML में बदलें — यह चैट में भी हो सकता है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="dsh-pipeline-check की संरचना: सामग्री और नियम-पैक parseMaterial → runCheck में जाते हैं; चरण-शृंखला चार स्तरों पर पढ़ी जाती है — रजिस्टर (PC-001), पंक्ति के भीतर (PC-002/004/006/007), पंक्तियों के बीच (PC-005/008) और पूरी शृंखला (PC-003); अंतर issues[] में और न-चली जाँचें skipped[] में जाती हैं, और दोनों चैनल समीक्षक तक पहुँचते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="dsh-pipeline-check की संरचना: सामग्री और नियम-पैक parseMaterial → runCheck में जाते हैं; चरण-शृंखला चार स्तरों पर पढ़ी जाती है — रजिस्टर (PC-001), पंक्ति के भीतर (PC-002/004/006/007), पंक्तियों के बीच (PC-005/008) और पूरी शृंखला (PC-003); अंतर issues[] में और न-चली जाँचें skipped[] में जाती हैं, और दोनों चैनल समीक्षक तक पहुँचते हैं">
 </picture>
 
-![dsh-pipeline-check का असली टर्मिनल रन](docs/assets/dsh-pipeline-check-demo.gif)
+![dsh-pipeline-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

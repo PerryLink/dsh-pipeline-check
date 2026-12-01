@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: a la izquierda el nombre y las frases de valor; a la derecha, un registro de la cadena documental de todo el proceso de un proyecto cuyos enlaces de licitación repiten el número del documento de inicio, el contrato se firma antes de la aprobación y el cambio tiene un importe no analizable y un marcador de plantilla; debajo, las tarjetas PC-004 y PC-005 y la línea del informe, con las diferencias y las comprobaciones no ejecutadas separadas y el veredicto en manos del revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: a la izquierda el nombre y las frases de valor; a la derecha, un registro de la cadena documental de todo el proceso de un proyecto cuyos enlaces de licitación repiten el número del documento de inicio, el contrato se firma antes de la aprobación y el cambio tiene un importe no analizable y un marcador de plantilla; debajo, las tarjetas PC-004 y PC-005 y la línea del informe, con las diferencias y las comprobaciones no ejecutadas separadas y el veredicto en manos del revisor">
 </picture>
 
 # dsh-pipeline-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-pipeline-check
 El material es JSON o YAML. La herramienta lee el `file` o el `material` que usted pasa y nunca modifica el original; Excel debe convertirse antes a JSON/YAML, algo que también puede hacerse en el chat.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-pipeline-check: el material y el paquete de reglas alimentan parseMaterial → runCheck; la cadena de etapas se lee en cuatro ámbitos — registro (PC-001), dentro de una fila (PC-002/004/006/007), entre filas (PC-005/008) y toda la cadena (PC-003); las diferencias van a issues[] y lo no ejecutado a skipped[], y ambos canales llegan al revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-pipeline-check: el material y el paquete de reglas alimentan parseMaterial → runCheck; la cadena de etapas se lee en cuatro ámbitos — registro (PC-001), dentro de una fila (PC-002/004/006/007), entre filas (PC-005/008) y toda la cadena (PC-003); las diferencias van a issues[] y lo no ejecutado a skipped[], y ambos canales llegan al revisor">
 </picture>
 
-![dsh-pipeline-check: ejecución real de terminal](docs/assets/dsh-pipeline-check-demo.gif)
+![dsh-pipeline-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

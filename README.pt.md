@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: à esquerda o nome e as frases de valor; à direita, um registo da cadeia documental de todo o processo de um projeto cujas ligações de concurso repetem o número do documento de arranque, o contrato é assinado antes da aprovação e a alteração tem um montante não analisável e um marcador de modelo; abaixo, os cartões PC-004 e PC-005 e a linha do relatório, com as diferenças e as verificações não executadas separadas e o veredicto nas mãos do revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: à esquerda o nome e as frases de valor; à direita, um registo da cadeia documental de todo o processo de um projeto cujas ligações de concurso repetem o número do documento de arranque, o contrato é assinado antes da aprovação e a alteração tem um montante não analisável e um marcador de modelo; abaixo, os cartões PC-004 e PC-005 e a linha do relatório, com as diferenças e as verificações não executadas separadas e o veredicto nas mãos do revisor">
 </picture>
 
 # dsh-pipeline-check
@@ -43,11 +43,11 @@ O `dsh-pipeline-check` lê um registo da cadeia documental de todo o processo de
 O material é JSON ou YAML. A ferramenta lê o `file` ou o `material` que passa e nunca modifica o original; o Excel deve ser convertido antes para JSON/YAML, o que também pode acontecer no chat.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-pipeline-check: o material e o pacote de regras alimentam parseMaterial → runCheck; a cadeia de etapas é lida em quatro âmbitos — registo (PC-001), dentro de uma linha (PC-002/004/006/007), entre linhas (PC-005/008) e toda a cadeia (PC-003); as diferenças vão para issues[] e o que não foi executado para skipped[], e ambos os canais chegam ao revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-pipeline-check: o material e o pacote de regras alimentam parseMaterial → runCheck; a cadeia de etapas é lida em quatro âmbitos — registo (PC-001), dentro de uma linha (PC-002/004/006/007), entre linhas (PC-005/008) e toda a cadeia (PC-003); as diferenças vão para issues[] e o que não foi executado para skipped[], e ambos os canais chegam ao revisor">
 </picture>
 
-![dsh-pipeline-check: execução real de terminal](docs/assets/dsh-pipeline-check-demo.gif)
+![dsh-pipeline-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

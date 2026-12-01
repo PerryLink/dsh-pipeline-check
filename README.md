@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-pipeline-check-hero-zh-light.webp" width="100%" alt="dsh-pipeline-check 配图：左列是插件名与价值句；右侧是一份项目全流程文件链条台账——招标环的文件编号与立项环相同、合同环的签署日期早于批复日期、变更环金额待定且文件名称残留模板，下方是 PC-004 与 PC-005 两张差异卡与报告行：差异与未执行分开列，结论留给审核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-zh-light.webp" width="100%" alt="dsh-pipeline-check 配图：左列是插件名与价值句；右侧是一份项目全流程文件链条台账——招标环的文件编号与立项环相同、合同环的签署日期早于批复日期、变更环金额待定且文件名称残留模板，下方是 PC-004 与 PC-005 两张差异卡与报告行：差异与未执行分开列，结论留给审核人">
 </picture>
 
 # dsh-pipeline-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-pipeline-check
 
 ## 它是什么
 
-![dsh-pipeline-check 真实终端运行](docs/assets/dsh-pipeline-check-demo.gif)
+![dsh-pipeline-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -49,8 +49,8 @@ dsh plugin --profile <name> add dsh-pipeline-check
 材料是 JSON 或 YAML；工具读取你传入的 `file` 或 `material`，原文件不会被修改。Excel 可先转成 JSON/YAML，对话里也能代转。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="dsh-pipeline-check 结构图：材料与规则包汇入 parseMaterial → runCheck；台账环节链按台账级（PC-001）、行内（PC-002/004/006/007）、跨行（PC-005/008）、全链（PC-003）四层范围核对，差异进 issues[]、未执行进 skipped[]，两条通道一起交给复核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="dsh-pipeline-check 结构图：材料与规则包汇入 parseMaterial → runCheck；台账环节链按台账级（PC-001）、行内（PC-002/004/006/007）、跨行（PC-005/008）、全链（PC-003）四层范围核对，差异进 issues[]、未执行进 skipped[]，两条通道一起交给复核人">
 </picture>
 
 ## 三步上手
