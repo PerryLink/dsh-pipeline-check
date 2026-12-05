@@ -7,13 +7,13 @@
 
 # dsh-pipeline-check
 
-Current version `0.2.12`.
+Current version `0.2.13`.
 
 **Know exactly what the register is missing — before the review starts, row by row and column by column.**
 
 A project whole-process document chain register checker for DeepSeek Harness: it reads the project header plus one row per stage document, applies eight register-level rules, and returns differences only — never a compliance verdict.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
