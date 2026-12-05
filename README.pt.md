@@ -11,8 +11,6 @@
 
 Um verificador do registo da cadeia documental de todo o processo de um projeto para o DeepSeek Harness: lê o cabeçalho do projeto mais uma linha por documento de etapa, aplica oito regras ao nível do registo e devolve apenas diferenças, nunca um veredicto de conformidade.
 
-Última verificação: DeepSeek Harness.
-
 Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
