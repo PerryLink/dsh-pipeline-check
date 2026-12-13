@@ -7,7 +7,7 @@
 
 # dsh-pipeline-check
 
-Current version `0.2.16`.
+Current version `0.2.17`.
 
 **Know exactly what the register is missing — before the review starts, row by row and column by column.**
 
@@ -49,9 +49,9 @@ Material is JSON or YAML. The tool reads the `file` or `material` you pass and n
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="dsh-pipeline-check structure: the material and the rule pack feed parseMaterial → runCheck; the stage chain is read at four scopes — ledger level (PC-001), inside a row (PC-002/004/006/007), across rows (PC-005/008) and across the whole chain (PC-003); differences reach issues[] and un-run checks reach skipped[], and both channels go to the reviewer">
 </picture>
 
-![dsh-pipeline-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
+![dsh-pipeline-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 ## Three-step setup
 

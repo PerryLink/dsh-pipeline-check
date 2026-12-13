@@ -47,9 +47,9 @@ El material es JSON o YAML. La herramienta lee el `file` o el `material` que ust
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-pipeline-check: el material y el paquete de reglas alimentan parseMaterial → runCheck; la cadena de etapas se lee en cuatro ámbitos — registro (PC-001), dentro de una fila (PC-002/004/006/007), entre filas (PC-005/008) y toda la cadena (PC-003); las diferencias van a issues[] y lo no ejecutado a skipped[], y ambos canales llegan al revisor">
 </picture>
 
-![dsh-pipeline-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
+![dsh-pipeline-check: mockup ilustrativo (salida real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 ## Instalación en tres pasos
 
@@ -131,7 +131,7 @@ Los nombres de columna se comparan sin distinguir mayúsculas y minúsculas y om
 | `PC-007` | los nombres de documento no conservan marcadores sin sustituir | warn | integridad del registro |
 | `PC-008` | los números de etapa son únicos | warn | unicidad del registro |
 
-### Una ejecución real
+### Una mockup ilustrativo (salida real renderizada)
 
 **Herramienta** `pipeline_check`
 

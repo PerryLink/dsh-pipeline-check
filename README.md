@@ -7,7 +7,7 @@
 
 # dsh-pipeline-check
 
-当前版本 `0.2.16`。
+当前版本 `0.2.17`。
 
 **在项目台账进入评审之前完成核对——哪一行、哪一栏、差什么，逐条指认。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-pipeline-check
 
 ## 它是什么
 
-![dsh-pipeline-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
+![dsh-pipeline-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-pipeline-check` 读取一份项目全流程文件链条台账——项目表头加每个环节文件一行——核对这份台账自身的齐备与自洽：是否写明项目、每行是否填写环节或文件、环节是否按你配置的顺序出现、批复与签署日期是否可解析且先后成立、文件编号是否唯一、金额是否可解析为数值、文件名称栏是否残留模板占位符。
 
