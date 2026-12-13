@@ -12,5 +12,36 @@
     "alt": "Animated dsh-pipeline-check terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-pipeline-check real tool-result card: the pipeline_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output report",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the pipeline_check tool result from a fixture session built with the plugin's real output on samples/quickstart/input/PC-001-unsafe.json (1 warn: PC-001 header lacks project and projectNo; PC-003 skipped because no stage order is configured). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T12:59:54.076Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-o/toolview-pipeline-20261213/session.v4.jsonl",
+    "session_id": "toolview-pipeline-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-o/scripts/capture-real-v3.mjs <token-url-file> toolview-pipeline-20261213 pipeline_check docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"pipeline_check\"]",
+      "card_state_ok": "[data-tool=\"pipeline_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"pipeline_check\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"pipeline_check\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"pipeline_check\" and the absolute sample path",
+      "output section is the tool's real render() text, starting with \"# dsh-pipeline-check 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 1 · 参考 0\", \"## 差异明细\" and \"### warn（1 条）\"",
+      "output contains \"`PC-001` [字段 project] 材料表头缺少 project、projectNo\" and the 未执行的检查 section naming PC-003",
+      "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+    ],
+    "image_sha256": "c0fdcb04b5b46589b88d44725f1315b1af1d8b191d0ca4cf5d23f1dcb1dee298",
+    "image_bytes": 100648
   }
 ]

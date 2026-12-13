@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: the plugin name and its value lines on the left; on the right a project whole-process file-chain ledger whose tendering link repeats the initiation document number, whose contract link is signed before approval, and whose change link holds an unparsable amount and a template placeholder — below it the PC-004 and PC-005 finding cards and the report line, with differences and un-run checks listed apart and the verdict kept for the reviewer">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png" width="100%" alt="dsh-pipeline-check real tool-result card: the pipeline_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output report">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>pipeline_check</code> tool result — the absolute path of the sample project ledger as input and the tool's genuine Markdown check report as output (PC-001: the header lacks project and projectNo, warn level; PC-003 is listed as not run because no stage order is configured). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-pipeline-check
 
-Current version `0.2.17`.
+Current version `0.2.18`.
 
 **Know exactly what the register is missing — before the review starts, row by row and column by column.**
 
@@ -356,6 +355,8 @@ Layout:
 | `rules/pipeline-check.yaml` | the rule pack, eight rules |
 | `rules/evidence/` | the verification record for every citation |
 | `tests/` | vitest; every rule has a paired compliant/violating fixture |
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 The bundled sample's result can be compared with `samples/quickstart/expected/result.json`; a screenshot is at [`docs/assets/quickstart.png`](docs/assets/quickstart.png). The README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) — the hero banner with Pillow, the structure diagram as hand-written SVG — and are safe to re-run; the READMEs reference the hero (zh/en, light and dark) and the flow-v5 structure diagram (light and dark, shared by all five languages), while the old single-skin flow and the demo images stay in `docs/assets/` for external links.
 

@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर परियोजना की संपूर्ण प्रक्रिया की दस्तावेज़-शृंखला का रजिस्टर, जिसमें निविदा की कड़ी आरंभ दस्तावेज़ का क्रमांक दोहराती है, अनुबंध पर अनुमोदन से पहले हस्ताक्षर हैं, और परिवर्तन में अपठनीय राशि तथा टेम्पलेट प्लेसहोल्डर है; नीचे PC-004 और PC-005 कार्ड तथा रिपोर्ट पंक्ति — अंतर और न-चली जाँचें अलग, निर्णय समीक्षक के पास">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png" width="100%" alt="dsh-pipeline-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में pipeline_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल की वास्तविक आउटपुट रिपोर्ट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>pipeline_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में नमूना परियोजना-रजिस्टर का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (PC-001: हेडर में project और projectNo नहीं, स्तर warn; PC-003 इसलिए "नहीं चला" में है कि चरण-क्रम कॉन्फ़िगर नहीं है)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-pipeline-check
+
+वर्तमान संस्करण `0.2.18`।
 
 **समीक्षा शुरू होने से पहले ही जानें कि रजिस्टर में क्या छूटा है — पंक्ति-दर-पंक्ति और कॉलम-दर-कॉलम।**
 
@@ -354,6 +355,8 @@ node samples/quickstart/run.mjs --check        # साथ दिया नम�
 | `rules/pipeline-check.yaml` | नियम-पैक, आठ नियम |
 | `rules/evidence/` | हर उद्धरण का सत्यापन रिकॉर्ड |
 | `tests/` | vitest; हर नियम के लिए अनुरूप/उल्लंघनकारी फ़िक्स्चर की जोड़ी |
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 साथ दिए नमूने के परिणाम की तुलना `samples/quickstart/expected/result.json` से की जा सकती है; स्क्रीनशॉट [`docs/assets/quickstart.png`](docs/assets/quickstart.png) में है। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप में बनती हैं — hero बैनर Pillow से और संरचना आरेख हाथ से लिखे SVG से — और सुरक्षित रूप से दोबारा चलाई जा सकती हैं; README केवल hero (zh/en, हल्का और गहरा) तथा flow-v5 संरचना आरेख (हल्का और गहरा, पाँचों भाषाओं द्वारा साझा) का संदर्भ देते हैं, जबकि पुराना एक-रूप फ़्लो और डेमो छवियाँ बाहरी लिंक के लिए `docs/assets/` में रहती हैं।
 

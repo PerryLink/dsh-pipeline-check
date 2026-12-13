@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-en-light.webp" width="100%" alt="dsh-pipeline-check: à esquerda o nome e as frases de valor; à direita, um registo da cadeia documental de todo o processo de um projeto cujas ligações de concurso repetem o número do documento de arranque, o contrato é assinado antes da aprovação e a alteração tem um montante não analisável e um marcador de modelo; abaixo, os cartões PC-004 e PC-005 e a linha do relatório, com as diferenças e as verificações não executadas separadas e o veredicto nas mãos do revisor">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado de dsh-pipeline-check: a chamada pipeline_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de saída real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>pipeline_check</code> — o caminho absoluto do registo de projeto de amostra como entrada e o relatório Markdown real da ferramenta como saída (PC-001: o cabeçalho não tem project nem projectNo, nível warn; PC-003 aparece como não executada porque não há ordem de etapas configurada). A sessão é um fixture construído a partir da saída real da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-pipeline-check
+
+Versão atual `0.2.18`.
 
 **Saiba exatamente o que falta no registo — antes de a revisão começar, linha por linha e coluna por coluna.**
 
@@ -354,6 +355,8 @@ Estrutura:
 | `rules/pipeline-check.yaml` | o pacote de regras, oito regras |
 | `rules/evidence/` | o registo de verificação de cada citação |
 | `tests/` | vitest; cada regra tem um par de fixtures conforme/violador |
+
+O hero do README é agora uma **captura real do cartão de resultado da ferramenta**, `docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png`: a saída real da ferramenta sobre a amostra incluída em `samples/quickstart` foi transformada por `make-session.mjs` numa sessão fixture v4 validada pelo host, renderizada pela interface web do DSH v0.3.0-rc.1 num `DSH_HOME` isolado e capturada com Playwright (2026-12-13; pipeline de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Os banners hero antigos gerados, o diagrama de fluxo e as imagens de demonstração permanecem em `docs/assets/` para ligações externas.
 
 O resultado do exemplo incluído pode ser comparado com `samples/quickstart/expected/result.json`; há uma captura em [`docs/assets/quickstart.png`](docs/assets/quickstart.png). As imagens do README são geradas programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) — o banner hero com Pillow e o diagrama de estrutura como SVG escrito à mão — e podem ser novamente executadas sem risco; os README referenciam apenas o hero (zh/en, claro e escuro) e o diagrama de estrutura flow-v5 (claro e escuro, partilhado pelos cinco idiomas), enquanto o antigo fluxo de uma só pele e as imagens de demonstração ficam em `docs/assets/` para ligações externas.
 

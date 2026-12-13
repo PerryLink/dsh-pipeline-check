@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-hero-zh-light.webp" width="100%" alt="dsh-pipeline-check 配图：左列是插件名与价值句；右侧是一份项目全流程文件链条台账——招标环的文件编号与立项环相同、合同环的签署日期早于批复日期、变更环金额待定且文件名称残留模板，下方是 PC-004 与 PC-005 两张差异卡与报告行：差异与未执行分开列，结论留给审核人">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-pipeline-check/main/docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png" width="100%" alt="dsh-pipeline-check 真实工具结果卡片：DeepSeek Harness Web UI 中 pipeline_check 工具调用展开后的输入参数与真实输出报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>pipeline_check</code> 工具结果的真实渲染——输入是样例项目台账的绝对路径，输出是工具真实返回的 Markdown 核对报告（PC-001：材料表头缺少 project、projectNo，级别 warn；PC-003 因未配置环节顺序而列入未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-pipeline-check
 
-当前版本 `0.2.17`。
+当前版本 `0.2.18`。
 
 **在项目台账进入评审之前完成核对——哪一行、哪一栏、差什么，逐条指认。**
 
@@ -343,6 +342,8 @@ node samples/quickstart/run.mjs --check        # 自带样例（先 build）
 | `rules/pipeline-check.yaml` | 规则包，8 条规则 |
 | `rules/evidence/` | 每条引文的核验记录 |
 | `tests/` | vitest；每条规则一对合规/违规夹具 |
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 自带样例的运行结果可对照 `samples/quickstart/expected/result.json`，截图见 [`docs/assets/quickstart.png`](docs/assets/quickstart.png)。配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成——hero 横幅用 Pillow 绘制、结构图用手写 SVG 绘制——可重复执行；README 只引用 hero（中英双版、深浅各一）与 flow-v5 结构图（深浅两版，五语共用），旧的单版流程图与演示图保留在 `docs/assets/` 供外链使用。
 

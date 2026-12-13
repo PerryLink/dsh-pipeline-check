@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.18] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `pipeline_check` output on `samples/quickstart/input/PC-001-unsafe.json` (1 warn: PC-001 header lacks project and projectNo; PC-003 skipped because no stage order is configured). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. README version lines synced to 0.2.18. Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.2.17] - 2026-12-13
 
 ### Changed
