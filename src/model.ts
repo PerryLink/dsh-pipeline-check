@@ -16,7 +16,7 @@ export const TOOL_NAME = 'pipeline_check'
 
 /** The register's column aliases, declared once so both the spec and the guard see them. */
 const COLUMNS = {
-  stageNo: ['序号', '环节序号', '编号', 'stageNo', 'no'],
+  stageNo: ['序号', '环节序号', 'stageNo', 'no'],
   stage: ['环节', '阶段', '项目阶段', 'stage'],
   document: ['文件名称', '文档名称', '文件', 'document'],
   docNo: ['文件编号', '文档编号', '编号', 'docNo'],
