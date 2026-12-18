@@ -6,13 +6,13 @@
 
 # dsh-pipeline-check
 
-Versão atual `0.2.19`.
+Versão atual `0.2.20`.
 
 **Saiba exatamente o que falta no registo — antes de a revisão começar, linha por linha e coluna por coluna.**
 
 Um verificador do registo da cadeia documental de todo o processo de um projeto para o DeepSeek Harness: lê o cabeçalho do projeto mais uma linha por documento de etapa, aplica oito regras ao nível do registo e devolve apenas diferenças, nunca um veredicto de conformidade.
 
-Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
