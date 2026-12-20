@@ -6,7 +6,7 @@
 
 # dsh-pipeline-check
 
-Versión actual `0.2.20`.
+Versión actual `0.2.21`.
 
 **Sepa exactamente qué le falta al registro — antes de que empiece la revisión, fila por fila y columna por columna.**
 
