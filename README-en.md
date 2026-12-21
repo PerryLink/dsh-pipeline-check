@@ -6,7 +6,7 @@
 
 # dsh-pipeline-check
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Know exactly what the register is missing — before the review starts, row by row and column by column.**
 
