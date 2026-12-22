@@ -1,7 +1,7 @@
 {
   "name": "dsh-pipeline-check",
   "version": "0.2.22",
-  "description": "项目全流程文件链条核对（按环节先后与金额口径核对链条自洽，仅提示差异，不作出定性结论）",
+  "description": "面向项目管理与投资合规人员的 DeepSeek Harness 纯本地核查插件：按规则库核对项目全流程文件链条台账的项目表头、环节文件齐备性、自定义环节顺序、批复与签署日期先后、编号唯一性及金额可解析性，输出逐行差异清单。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "docs/assets/dsh-pipeline-check-tool-card-2026-12-13.png",
     "samples",
@@ -63,10 +64,13 @@
   },
   "keywords": [
     "deepseek-harness",
-    "dsh",
     "dsh-plugin",
-    "cordis",
-    "pipeline"
+    "project-pipeline",
+    "document-chain",
+    "investment-audit",
+    "stage-order",
+    "checker",
+    "offline"
   ],
   "author": {
     "name": "PerryLink"
