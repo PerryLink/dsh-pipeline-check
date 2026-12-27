@@ -5,12 +5,17 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
 > npm 累计下载量：**5,425**（2026-10-07 至 2026-12-21，[官方 API 核验](https://api.npmjs.org/downloads/point/2026-10-07:2026-12-21/dsh-pipeline-check)；npm 官方口径，含 CI/镜像/爬虫）
 <!-- /automd:npm-downloads -->
+
+
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
 
 ## 简介
 
@@ -43,6 +48,11 @@ pnpm install && pnpm run build && node samples/quickstart/run.mjs --check
 样例输入与期望输出位于 `samples/quickstart/`。
 
 ![快速上手运行截图](docs/assets/quickstart.png)
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -78,7 +88,7 @@ pnpm install && pnpm run build && node samples/quickstart/run.mjs --check
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
 - **包管理器**：`pnpm@11.7.0`
 - **运行方式**：纯本地离线，支持 Windows / macOS / Linux
