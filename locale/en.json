@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Pipeline chain check",
-    "description": "Know exactly what the register is missing — before the review starts, row by row and column by column."
+    "description": "Know exactly what the register is missing — before the review starts, row by row and column by column.",
+    "detail": "docs/MARKET-en.md"
   }
 }
